@@ -1,1 +1,8 @@
-Vaidh/Technical_Report.pdf
+.venv/
+__pycache__/
+*.pyc
+.env
+.streamlit/secrets.toml
+*.zip
+.DS_Store
+Technical_Report.pdf
