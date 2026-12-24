@@ -1,83 +1,72 @@
-# Vaidh · local legal research and evidence review
+# Vaidh
 
-This demonstration uses the supplied public legal corpus and two synthetic matters. Sources may be incomplete or outdated. The research note is a selection of quotations. Verify their context and authorship. The matter selector separates workspaces in a session. Anyone using this demo can intentionally select either sample. It has no authentication and must never be used with real client data.
+**Legal research and evidence review for Indian case files**
 
-## Run
+[Open Vaidh on Streamlit](https://whydh-ai.streamlit.app/)
 
-Extract the complete archive before starting. Everything below assumes a working directory containing app.py. A 64-bit Python 3.13 installation is recommended. Windows users can double-click start_windows.cmd. It creates a virtual environment and checks dependencies on each launch. On first use allow a few minutes for pip. No API key, GPU, external index service, accounts or model downloads are needed during inference. Keep about 2 GB disk and 2 GB available RAM for a comfortable local run.
+A supplier says it received **₹80,000**. The buyer says it paid **₹4,80,000** in full. A corrected reply changes the payment date by two days. Which statement can you cite, and what still needs to be verified?
 
-Windows PowerShell:
+Vaidh brings the documents, legal research and meeting notes for this fictional dispute into one workspace. You can compare what each party said, open the passage behind a claim and see which evidence the legal team still needs to collect.
 
-    py -3.13 -m venv .venv
-    .\.venv\Scripts\python.exe -m pip install -r requirements.txt
-    .\.venv\Scripts\python.exe -m streamlit run app.py
+> **Try it with the sample files.** Both matters are fictional and available to every visitor. The matter selector keeps the workspaces separate during review, but anyone can switch between them. Keep confidential documents off the public demo.
 
-macOS or Linux with matching wheels:
+## Explore a case in five minutes
 
-    python3.13 -m venv .venv
-    source .venv/bin/activate
-    python -m pip install -r requirements.txt
-    python -m streamlit run app.py
+Open the [Streamlit app](https://whydh-ai.streamlit.app/) and select **A · Aster Components** under **Active matter** in the sidebar. All the files you need are already there.
 
-Open http://localhost:8501 in a browser if it does not open automatically. Stop the process with Ctrl+C. Use Reset workspace to clear selections, uploads and session results. Start with matter A. All sources, indexes, logs and CPU inference models are included.
+### 1. See where the accounts disagree
 
-## Walkthrough
+On **Case desk**, select **Inspect statement** under either amount. Read the highlighted sentence alongside the original PDF. Notice that the petition gives an amount received but leaves the payment date unstated. The invoice date and due date answer different questions.
 
-1. Case desk shows the two parties' statements. Move the pointer across the paper folio. Inspect a statement to open the original.
-2. Documents opens four required public samples and the selected matter's files. Choose the English scan and select an amount. Switch to the Hindi statute to inspect the duplicate SHA-256. Its native text is suspect so the reader defaults to OCR. Force OCR can be switched off. You can upload the duplicate or select one page of a new sample (12 MB maximum). Custom pages stay in the session. Use a distinct name to retain a corrected upload. The supplied V1/V2 pair has permanent citations. Session-only uploads do not have a durable version history.
-3. Research > Public law. Choose Q10 to inspect the question derived from the petition. Click Search. Open a quotation or a ranked paragraph. Choose Q01, Hybrid, Follow graph links and search again. Compare the original answer in the expander. Graph is a separate pre-reranking experiment. Q09 returns statute evidence with no court/date filters.
-4. Comparison. Click the amounts. Switch to response_v2.pdf. Inspect the permanent V1 citation. Check C03, C04 and the remaining claims. The rule checker is limited to payment assertions like these examples. Novel legal claims need human review.
-5. Meeting shows edited minutes and raw predictions. Expand a source turn. Inspect M05, M07, M09 and M11. The rules are conservative for this example and are not a general coreference or rescheduling model.
-6. Change to B, open Research > Matter files, then Find payment evidence. Expect the B payment and date. Meeting must have no source in B. Cross-matter uploads or comparisons must be reselected after any switch. Re-select A for the original workspace.
-7. Benchmarks provides per-question evidence, model comparisons, checks and timing. Recovery opens a malformed test input and reports the failing stage.
+### 2. Check what the correction changes
 
-## Run tests and rebuild
+Open **Comparison** and switch from `response_v1.pdf` to `response_v2.pdf`. The reply's payment date changes from **28 March** to **30 March 2026**. The petition's missing date stays missing.
 
-In the active virtual environment (or replace python with .\.venv\Scripts\python.exe on Windows):
+Select **Open permanent citation · response v1 / R2** to see the original wording. Then compare the two decisions under **Check the same claim against two replies**. The original supports the statement about 28 March. The correction no longer supports it. Neither reply proves that a bank transfer occurred.
 
-    python -m unittest -v test_vaidh
-    python evaluate.py
+### 3. Research the disputed certificate
 
-The second command refreshes results/ including timings on this machine. The report records the original run. Hardware and quantized CPU kernels can change results slightly. The stored full-corpus vectors are paired with assets/dense. To rebuild them in the original order run:
+Go to **Research → Public law** and choose **Q10 · Derive from petition.pdf**. Vaidh reads the petition and proposes a question about whether a no-dues certificate prevents a contractor from making a further claim.
 
-    python engine.py
-    python evaluate.py
+Keep **Hybrid + A** selected and click **Search 1,000,000 words**. Open the numbered sources under the research note. Look for the difference between a voluntary settlement and a certificate allegedly signed under pressure.
 
-Full indexing measured about four minutes on the test laptop with six CPU inference threads. The first search also builds BM25 postings in memory. The library comes from data/clean_corpus/documents.jsonl. To restore original inputs copy the entire supplied data folder alongside app.py without altering text or offsets. No judgment PDFs are available. Statutory PDFs use the supplied page maps. Results use zero-based character offsets, exclusive end. PDF page numbers start at one.
+You can also enter your own question. For example:
 
-## Training and reproduction
+> What evidence of loss is needed when a contract specifies compensation for breach?
 
-training/vaidh_final.py is the complete Marimo notebook with embedded training inputs. With Python 3.13 and uv, run "uv run training/vaidh_final.py" and use the notebook controls, or open the file in Molab. The original training run used Molab CUDA. For local editing use a separate environment with marimo, torch, transformers==4.48.3, safetensors and numpy then run "marimo edit training/vaidh_final.py". Train all downloads the two base models on first use. Save vaidh_final_trained.zip. The original run took under a minute after setup. CPU training may take much longer.
+Use the court, date and document-type filters to narrow the search. For a second way to explore the evidence, choose **Q01**, select **Hybrid**, turn on **Follow graph links** and search again. Under **Evidence paths**, inspect how judgments mention Section 74. A citation shows a connection, not necessarily agreement.
 
-The 60 AI-assisted relevance examples in training/pairs.jsonl were selected from ten train families. Questions and reasons were written against source passages. Selection checks include exact original slices, train membership, held-out family separation and nine-word reference overlap. Review labels in context before representing them as personally verified. Seven questions fit and three whole families validate. A uses unit weights and B triples the hard-negative weight. train_rankers chooses by held-out MRR@5, breaks ties toward A, refits on all 60 and freezes both before public scoring. Method reference: https://www.microsoft.com/en-us/research/publication/learning-to-rank-using-gradient-descent/
+### 4. Find out who needs to do what
 
-The role model updates the full encoder using the supplied boundaries, with fixed 12-label order and context rules for initial and final runs. See training/settings.json, epochs.json, meeting_metrics.json, rankers.json and the prediction JSONL files. No public labels are features. The original training was followed by model conversion. In a separate conversion environment, with requirements.txt installed, run:
+Open **Meeting → Minutes**. Expand the source turns beside the action items. Meera agreed to collect bank records by **10 April 2026**. The request for a readable certificate has no assigned owner or deadline.
 
-    python -m pip install torch==2.8.0 transformers==4.48.3 onnx==1.19.1
-    python -m zipfile -e vaidh_final_trained.zip export
-    python convert.py export
-    python evaluate.py
+Switch to **Raw predictions** to see how the model classified each passage, or **Transcript** to check whether a suggestion became a commitment. In this meeting, someone proposed sending a demand letter, but the team never authorised it.
 
-Conversion replaces the three CPU model folders. Copy the new logs, metrics and predictions from export to training to display the new experiment. Only rebuild if reproducing the full pipeline. The packaged ONNX models already run offline. Dynamic quantization can change individual outputs. The meeting dashboard records the original training metrics. Search metrics use the deployed CPU rerankers. The dense index uses a separate frozen general-purpose encoder.
+### 5. Try the same invoice in another matter
 
-## Online demo
+Switch to **B · Malabar Trading**. Open **Research → Matter files** and select **Find payment evidence**. Both matters use invoice `INV-2026-017`, but B's documents report **₹1,60,000 on 7 April 2026**. This is why an invoice number alone cannot identify the right evidence.
 
-Keep the supplied materials in a private GitHub repository. Only publish the synthetic demo if permitted by the assessment organizer and source terms. Do not put real client material, keys or local environments in this folder. Each model is below 100 MB but above the browser uploader limit. Use GitHub Desktop or Git from this extracted directory and push to an empty private repository.
+Use **Reset workspace** to clear the session and start again.
 
-    git init -b main
-    git add .
-    git commit -m "Vaidh Streamlit demo"
-    git remote add origin https://github.com/YOUR_USERNAME/YOUR_PRIVATE_REPO.git
-    git push -u origin main
+## Other ways to use Vaidh
 
-At https://share.streamlit.io sign in with GitHub, authorize the private repository, choose Create app, select GitHub, enter the repository, main and app.py. Select Python 3.13 under Advanced settings. Click Deploy. No secrets are required. After startup, test each page. Under App settings > Sharing > Who can view this app choose This app is public and searchable if you want open access. Check the streamlit.app URL in a private browser window. Keep the repository private. Cloud memory and upload policies may change. A public link is a demo only. A hosted run has not been verified here.
+| If you need to… | Where to go |
+| --- | --- |
+| Check whether a scan preserved an amount or the word “not” | **Documents** — choose an English or Hindi scan, select a detected detail and compare it with the page image. |
+| Review a new sample | **Documents → Upload PDF** — choose a page and language. Use **Force OCR** if the selectable text looks corrupted. |
+| Find a specific phrase or explore a concept | **Research** — Sparse matches words, Dense finds similar meanings and Hybrid combines the rankings. Hybrid + A or B rescores the top 20 candidates. |
+| Check how well the tools performed | **Benchmarks** — inspect individual searches, graph comparisons, meeting roles, OCR errors, claim checks and response times. |
 
-## Acknowledgements and constraints
+## How much can you rely on the results?
 
-The legal data, scenario files, provisional role labels and fictional PDFs come from the Applied AI Student Pack. No claim of current legal authority is made. Models and OCR languages are redistributed here for local assessment. Retain their source licenses and attribution. Model sources:
+The public library contains **241 Supreme Court judgment records and three statutory extracts**. It covers the supplied material and may omit later developments. The research note quotes selected passages. Open the surrounding text to distinguish a lawyer's submission from the court's finding.
 
-- https://huggingface.co/sentence-transformers/all-MiniLM-L6-v2 (meeting base and onnx/model_quint8_avx2.onnx for search)
-- https://huggingface.co/cross-encoder/ms-marco-MiniLM-L6-v2 (rerankers)
-- https://github.com/tesseract-ocr/tessdata_fast (eng, hin)
+On ten sample searches, reranking raised average **Recall@5 from 65% to 75%**. That means more of the known relevant passages appeared among the first five results. Following graph links slightly lowered the average first-hit ranking on the three graph tests. The **Benchmarks** screen shows both outcomes.
 
-The runtime uses Streamlit, NumPy, pandas, ONNX Runtime, Hugging Face tokenizers, PyMuPDF, Tesseract via tesserocr, RapidFuzz and psutil. Check the relevant source and library terms before redistribution, including PyMuPDF licensing. AI assistance was used for planning, pair preparation, code, notebook creation, testing, reporting and demo production. The candidate ran the training notebook. Scores are from actual runs. There is no guarantee of generalization to new legal contexts. The two-page report and results record observed limitations.
+The meeting classifier scored **83.31% macro-F1** across 12 roles on ten held-out meetings before CPU conversion. It can still confuse a past payment date with a future deadline. Check the linked transcript before assigning work.
+
+Vaidh is a research aid. It cannot establish disputed facts or determine which law currently applies to a real matter.
+
+## Project credits
+
+Built for the Applied AI Developer Assignment, Exploration Lab, IIT Kanpur, using the supplied legal corpus and synthetic case materials. Vaidh uses Streamlit, Tesseract OCR, PyMuPDF, ONNX Runtime and fine-tuned MiniLM models. AI assistance contributed to project planning, example preparation, implementation, testing and documentation.
