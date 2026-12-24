@@ -1,0 +1,26 @@
+{
+  "en": {
+    "text": "SYNTHETIC OCR EXERCISE\n\nThis is a controlled assessment page, not a court record.\nInvoice reference: OCR-2026-004. Total invoice amount: INR 480,000.\nThe amount received was INR 80,000. The invoice has NOT been fully paid.\n\nThe payment date is not recorded. Preserve the negation and the amounts when cleaning this\npage.\n",
+    "characters": 318,
+    "edits": 0,
+    "cer": 0.0
+  },
+  "hi": {
+    "text": "कृत्रिम ओसीआर अभ्यास\n\nयह केवल मूल्यांकन के लिए बनाया गया पृष्ठ है। यह किसी अदालत का दस्तावेज नहीं है।\nचालान संख्या: 000२-2026-004। कुल चालान राशि: 4,80,000 रुपये।\n\nप्राप्त राशि 80,000 रुपये है। चालान का पूरा भुगतान नहीं हुआ है।\n\nभुगतान की तारीख दर्ज नहीं है। पाठ साफ करते समय राशि और नहीं शब्द को सुरक्षित रखें।\n",
+    "characters": 307,
+    "edits": 4,
+    "cer": 0.013029315960912053
+  },
+  "duplicates": [
+    "99f550c80981edcd063bc82d2a4fcb434e3257a435ed76bdda7ca1115752b74e",
+    "99f550c80981edcd063bc82d2a4fcb434e3257a435ed76bdda7ca1115752b74e"
+  ],
+  "failure": "PDF open / FileDataError",
+  "claims": {
+    "counts": {
+      "Supported": 3,
+      "Unsupported": 6
+    },
+    "accuracy": 1.0
+  }
+}

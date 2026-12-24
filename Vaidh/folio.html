@@ -1,0 +1,25 @@
+<!doctype html><html><style>
+*{box-sizing:border-box}body{margin:0;background:#182f2c;color:#fff9ea;overflow:hidden}
+main{position:relative;height:310px;padding:35px 4%;background:radial-gradient(ellipse at 82% 35%,#41675d 0,transparent 53%),linear-gradient(107deg,#142e2b,#193732);overflow:hidden}
+header,footer{font:11px monospace;letter-spacing:2px;color:#efc486}h1{font:normal clamp(37px,5.8vw,68px)/1.01 Georgia;letter-spacing:-2px;margin:23px 0 16px}
+em{color:#f8d6a4}footer{position:absolute;bottom:25px;color:#bed1c7;letter-spacing:1px}
+#space{position:absolute;inset:0 0 0 55%;perspective:950px;display:grid;place-items:center}
+#book{width:195px;height:243px;position:relative;transform-style:preserve-3d;transform:rotateX(46deg) rotateZ(-30deg);transition:transform .35s}
+article{position:absolute;inset:0;background:#f7efd9;border:1px solid #b6a988;box-shadow:0 2px 1px #0003;padding:21px;color:#253a34;transform-origin:0 80%}
+article:first-child{background:#b04a32;box-shadow:-18px 21px 27px #06191299}
+article:nth-child(7){background:repeating-linear-gradient(#f6eed7 0 10px,#dcd3be 10px 11px)}
+article:last-child{background:linear-gradient(100deg,#cfc2a5,#fdf6e4 19%,#f7edcf);border-left:6px double #998e71}
+b{display:block;font:italic 54px Georgia;border-bottom:1px solid #353b36;padding:17px 0}
+small{font:9px monospace;letter-spacing:1.1px}
+i{position:absolute;right:15px;bottom:19px;border:3px double #a94434;color:#a94434;padding:14px 10px;border-radius:50%;transform:rotate(14deg);font:18px Georgia}
+@media(max-width:610px){#space{opacity:.25;left:65%}h1,header,footer{position:relative;z-index:2}footer{position:absolute;font-size:9px}}
+</style><main><div id="space"><div id="book"></div></div><header>VAIDH &nbsp; / &nbsp; CASEBOOK &nbsp; № {{scope}}</header>
+<h1>{{title}}<br><em>{{subtitle}}</em></h1><footer>INV-2026-017 &nbsp; / &nbsp; {{count}} PRIVATE FILES &nbsp; / &nbsp; SIMULATION</footer></main>
+<script>
+const book=document.querySelector('#book')
+for(let j=0;j<13;j++){const el=document.createElement('article');el.style.transform='translateZ('+j*3+'px) rotate('+(j===0?0:Math.sin(.44*j)*9)+'deg)';book.appendChild(el)}
+book.lastChild.innerHTML='<small>MATTER &nbsp; {{scope}} / 26</small><b>Vaidh</b><small>FILE OF RECORD</small><i>§ 74</i>'
+if(!matchMedia('(prefers-reduced-motion: reduce)').matches){
+document.onpointermove=e=>book.style.transform='rotateX('+(38+16*e.clientY/310)+'deg) rotateY('+(e.clientX/innerWidth-.5)*25+'deg) rotateZ(-30deg)'
+document.onpointerleave=()=>book.style.transform=''}
+</script></html>

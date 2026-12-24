@@ -1,0 +1,6 @@
+*.onnx binary
+*.npy binary
+*.pdf binary
+*.traineddata binary
+*.jsonl -text
+*.txt -text

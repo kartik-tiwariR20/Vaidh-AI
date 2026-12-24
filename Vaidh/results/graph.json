@@ -1,0 +1,202 @@
+{
+  "members": [
+    "sc-2438a5933b0f5db1",
+    "sc-26aa2adfaf277f30",
+    "sc-4c4284c9c3e39208",
+    "sc-796c056cd27c4167",
+    "sc-7e4e483983b04ca5",
+    "sc-8fcec41b4f558d04",
+    "sc-a2ed0c333c005b26",
+    "sc-ab2a746e4d3deaf9",
+    "sc-abaf0e20b5b849c1",
+    "sc-cda23a965265eca6",
+    "sc-efbf193a24e75f12",
+    "statute-contract-extract"
+  ],
+  "edges": [
+    {
+      "doc": "sc-2438a5933b0f5db1",
+      "topic": "Arbitration",
+      "start": 2199,
+      "end": 2530,
+      "quote": " only if- (a) the party making the application furnishes proof that- (i) a party was under some incapacity, or (ii) the arbitration agreement is not valid under the law to which the parties have subjected it or, failing any indication thereon, under the law for the time being in force; or (iii) the party making the application wa",
+      "pid": 2190
+    },
+    {
+      "doc": "sc-2438a5933b0f5db1",
+      "topic": "Contract Act",
+      "start": 14253,
+      "end": 14582,
+      "quote": "accordance with the substantive law for the time being in force in India. Admittedly, substantive law would include the Indian Contract Act, the Transfer of Property Act and other such laws in force. Suppose, if the award is passed in violation of the provisions of the Transfer of Property Act or in violation of the Indian Cont",
+      "pid": 2211
+    },
+    {
+      "doc": "sc-2438a5933b0f5db1",
+      "topic": "§ 74",
+      "start": 48447,
+      "end": 48767,
+      "quote": "st this, learned senior counsel Mr. Dave submitted that it is settled law that for the breach of contract provisions of Section 74 of the Contract Act would be applicable and compensation / damages could be awarded only if the loss is suffered because of the breach of contract. He submitted that this principle is laid ",
+      "pid": 2273
+    },
+    {
+      "doc": "sc-2438a5933b0f5db1",
+      "topic": "§ 73",
+      "start": 80257,
+      "end": 80577,
+      "quote": " of breach of contract is unqualified except as to the maximum stipulated; and compensation has to be reasonable. Under Section 73, when a contract has been broken, the party who suffers by such breach is entitled to receive compensation for any loss caused to him which the parties knew when they made the contract to b",
+      "pid": 2331
+    },
+    {
+      "doc": "sc-26aa2adfaf277f30",
+      "topic": "Contract Act",
+      "start": 2997,
+      "end": 3319,
+      "quote": "by way of security for due performance of a contract, where the amount forfeited is not unreasonable, Section 74 of the Contract Act has no application. The Court observed that the decision of this Court in Fateh Chand v. Balkishan Dass did not purport to overrule the previous \"trend of authorities\" to the effect that ea",
+      "pid": 2383
+    },
+    {
+      "doc": "sc-26aa2adfaf277f30",
+      "topic": "§ 74",
+      "start": 2979,
+      "end": 3299,
+      "quote": "f a sum deposited by way of security for due performance of a contract, where the amount forfeited is not unreasonable, Section 74 of the Contract Act has no application. The Court observed that the decision of this Court in Fateh Chand v. Balkishan Dass did not purport to overrule the previous \"trend of authorities\" t",
+      "pid": 2383
+    },
+    {
+      "doc": "sc-4c4284c9c3e39208",
+      "topic": "Arbitration",
+      "start": 1290,
+      "end": 1621,
+      "quote": "ant filed an application in the Court, under section 20 of the Arbitration Act, 1940 seeking a direction for filing the arbitration agreement in the court and referring the dispute to arbitration. A Single Judge of the High Court dismissed the application as barred by time. This decision was upheld by the Division Bench. Allowing",
+      "pid": 3991
+    },
+    {
+      "doc": "sc-796c056cd27c4167",
+      "topic": "Contract Act",
+      "start": 396,
+      "end": 725,
+      "quote": "or-\"the contract contains any other stipulation by way of penalty\", if applicable, to all stipulation by way of penalty-Indian Contract Act, 1872 (Act IX of 1872), i. 74 --Code of Civil Procedure, 1908 (Act 5 of 1908), s. 2 (12) and O. 20 r. 12(1) (c).\n\nHEADNOTE: By agreement dated March 21, 1949, the plaintiff contracted to se",
+      "pid": 5170
+    },
+    {
+      "doc": "sc-796c056cd27c4167",
+      "topic": "§ 74",
+      "start": 2763,
+      "end": 3078,
+      "quote": " Duty not to enforce the penalty clause but only to award reasonable compensation is statutorily imposed upon courts by s. 74 of the Indian Contract Act. In all cases, therefore, where there is a stipulation in the nature of penalty for forfeiture of an amount deposited pursuant to' the terms of a contract which e",
+      "pid": 5175
+    },
+    {
+      "doc": "sc-7e4e483983b04ca5",
+      "topic": "Contract Act",
+      "start": 159,
+      "end": 488,
+      "quote": "\nCITATION: 1970 AIR 1955 1970 SCR (1) 928 1969 SCC (2) 586\n\nCITATOR INFO: RF 1970 SC1986 (33) F 1973 SC1098 (3,4)\n\nACT: Indian Contract Act (9 of 1872), s. 74 Deposit of money as guarantee for due performance of contract for supply of goods-Breach of contract--Forfeiture of deposit--Proof of loss suffered when necessary--Scope ",
+      "pid": 5454
+    },
+    {
+      "doc": "sc-7e4e483983b04ca5",
+      "topic": "§ 74",
+      "start": 192,
+      "end": 507,
+      "quote": " (1) 928 1969 SCC (2) 586\n\nCITATOR INFO: RF 1970 SC1986 (33) F 1973 SC1098 (3,4)\n\nACT: Indian Contract Act (9 of 1872), s. 74 Deposit of money as guarantee for due performance of contract for supply of goods-Breach of contract--Forfeiture of deposit--Proof of loss suffered when necessary--Scope of section--\"Whethe",
+      "pid": 5454
+    },
+    {
+      "doc": "sc-8fcec41b4f558d04",
+      "topic": "Contract Act",
+      "start": 286,
+      "end": 615,
+      "quote": "R 1965 SC1523 (1) R 1968 SC1024 (8) R 1971 SC1756 (11) F 1977 SC1019 (1,11) A 1980 SC1717 (26) A 1980 SC1717 (26)\n\nACT: Indian Contract Act (IX of 1872), s. 56- Agreement to sell land-Doctrine of frustration- Applicability-Doctrine whether applicable in India- Scope of s. 56 Impossible meaning of- Agreement for sale of land-Buy",
+      "pid": 5956
+    },
+    {
+      "doc": "sc-a2ed0c333c005b26",
+      "topic": "Contract Act",
+      "start": 15248,
+      "end": 15570,
+      "quote": "er that since the letter of 1.12.1987 had been issued under a mistake of fact, it would be void under Section 20 of the Contract Act and the said letter should, therefore, be ignored. If it is ignored, then the termination of the contract and the forfeiture of earnest money are completely in order as the appellant was in",
+      "pid": 6511
+    },
+    {
+      "doc": "sc-a2ed0c333c005b26",
+      "topic": "§ 74",
+      "start": 32977,
+      "end": 33297,
+      "quote": "d the finding of the Division Bench on this aspect is hereby reversed.\n\n30. We now come to the reasoning which involves Section 74 of the Contract Act. The Division Bench held: \"38. The learned Single Judge has held that the property was ultimately auctioned in the year 1994 at a price which fetched DDA a handsome retu",
+      "pid": 6545
+    },
+    {
+      "doc": "sc-a2ed0c333c005b26",
+      "topic": "§ 73",
+      "start": 47058,
+      "end": 47378,
+      "quote": " of breach of contract is unqualified except as to the maximum stipulated; and compensation has to be reasonable. Under Section 73, when a contract has been broken, the party who suffers by such breach is entitled to receive compensation for any loss caused to him which the parties knew when they made the contract to b",
+      "pid": 6570
+    },
+    {
+      "doc": "sc-ab2a746e4d3deaf9",
+      "topic": "No dues",
+      "start": 30882,
+      "end": 31210,
+      "quote": "spute to arbitration. Similarly, where one of the parties to the contract issues a full and final discharge voucher (or no due certificate as the case may be) confirming that he has received the payment in full and final satisfaction of all claims, and he has no outstanding claim, that amounts to discharge of the contract by a",
+      "pid": 6769
+    },
+    {
+      "doc": "sc-ab2a746e4d3deaf9",
+      "topic": "Arbitration",
+      "start": 11600,
+      "end": 11931,
+      "quote": "Act was limited. It is submitted that once the petitioner establishes that the contract between the parties contains an arbitration agreement, and that the dispute raised is in respect of a claim arising out of such contract, the dispute has to be referred to arbitration; that any contention by the appellant that there is dischar",
+      "pid": 6735
+    },
+    {
+      "doc": "sc-abaf0e20b5b849c1",
+      "topic": "Arbitration",
+      "start": 3458,
+      "end": 3789,
+      "quote": " non-arbitrable and unenforceable. The High Court had erroneously proceeded on the premise of mere existence of a valid arbitration agreement, without considering that such an agreement was inextricably connected with the existence of a live dispute. Even though limitation was a mixed question of fact and law, and is ordinarily t",
+      "pid": 6837
+    },
+    {
+      "doc": "sc-cda23a965265eca6",
+      "topic": "Arbitration",
+      "start": 12010,
+      "end": 12341,
+      "quote": "in question: Question 1: Whether Clause 9 of the Memorandum of Understanding dated 24th of January, 1989 constitutes an arbitration agreement; and whether the decision of the Chairman, IFCI dated 8th December, 1995 constituted an award? and Question 2: Whether Suit No. 1394/1996 is an abuse of the process of court? Question No.1:",
+      "pid": 8069
+    },
+    {
+      "doc": "sc-efbf193a24e75f12",
+      "topic": "No dues",
+      "start": 9352,
+      "end": 9680,
+      "quote": "by completion of the contract work and acceptance of the final bill in full and final satisfaction and after issuance a No Due Certificate' by the contractor, can\n\nany party to the contract raise any dispute for reference to arbitration? While answering the said issue this Court held:- \"27. Even when rights and obligations of ",
+      "pid": 9798
+    },
+    {
+      "doc": "sc-efbf193a24e75f12",
+      "topic": "Arbitration",
+      "start": 9720,
+      "end": 10051,
+      "quote": " does not come to an end inter alia for the purpose of determination of the disputes arising thereunder, and, thus, the arbitration agreement can be invoked. Although it may not be strictly in place but we cannot shut our eyes to the ground reality that in a case where a contractor has made huge investment, he cannot afford not t",
+      "pid": 9798
+    },
+    {
+      "doc": "statute-contract-extract",
+      "topic": "§ 74",
+      "start": 11840,
+      "end": 12177,
+      "quote": "econd ship over \nthat agreed upon for the first, but not the sum of money which B lost by arriving in Sydney too late. \n74. Compensation for breach of contract where penalty stipulated for.—1[When a contract has \nbeen broken, if a sum is named in the contract as the amount to be paid in case of such breach, or if the \ncontract contains",
+      "pid": 10523
+    },
+    {
+      "doc": "statute-contract-extract",
+      "topic": "§ 73",
+      "start": 1876,
+      "end": 2210,
+      "quote": "d to recover so much of the charge as was \nillegally excessive. \nCHAPTER VI \nOF THE CONSEQUENCES OF BREACH OF CONTRACT \n73.Compensation for loss or damage caused by breach of contract.—When a contract has been \nbroken, the party who suffers by such breach is entitled to receive, from the party who has broken the \ncontract, compensat",
+      "pid": 10503
+    }
+  ]
+}
